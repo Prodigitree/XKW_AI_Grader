@@ -25,3 +25,8 @@ config/*
 *.zip
 
 data/review_batches/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
