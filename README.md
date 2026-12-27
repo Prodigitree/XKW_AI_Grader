@@ -1,4 +1,11 @@
-# 学科网 AI 辅助阅卷助手 (`xkw-ai-grader`)
+# 学科网 AI 辅助阅卷助手 (`XKW_AI_Grader`)
+
+![Version](https://img.shields.io/badge/Version-v0.12.2-blue?style=flat-square)
+![Status](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E7%A8%B3%E5%AE%9A%E5%8F%AF%E7%94%A8-brightgreen?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+
+> **项目状态**：✅ 稳定可用（按需维护，当前版本 `v0.12.2`）｜**后续规划**：保持日常阅卷稳定运行，按实际使用反馈迭代题型评分规则与模型适配。
 
 面向在线主观题阅卷场景的桌面端辅助工具（当前版本 **`v0.12.2`**，评分协议 **`grade-v050-6-holistic`**），基于 **Python + Selenium + Tkinter + SQLite + 大模型 API** 构建。
 
